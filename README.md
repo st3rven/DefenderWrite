@@ -40,9 +40,9 @@ Check the output log file (**result.txt**) and look for executable files that ha
 
 Youtube: [https://www.youtube.com/watch?v=n8FuFoPEZHs](https://www.youtube.com/watch?v=n8FuFoPEZHs)
 
-## ☕ Like what I do? You can fuel my creativity with a coffee!
+## 🐦 Enjoying my work? Support the journey by following me on X
 
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/twosevenonethree)
+[![Twitter Follow](https://img.shields.io/twitter/follow/TwoSevenOneT?style=for-the-badge&logo=x&color=000)](https://x.com/TwoSevenOneT)
 
 ## Tools For Security Researcher and Hacker
 
